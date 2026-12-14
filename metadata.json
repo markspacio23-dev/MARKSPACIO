@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Luna Rosa — Tienda & CRM",
+  "description": "Tienda de ropa deportiva femenina en Paraguay con AI Stylist integrada y panel CRM de ventas unificado.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
